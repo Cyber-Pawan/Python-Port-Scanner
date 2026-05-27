@@ -1,0 +1,134 @@
+PORT SCANNER USING PYTHON
+
+Internship Project Report
+
+Submitted By
+
+- Name: Pawan
+- Course: BSc Computer Science & Artificial Intelligence
+- Organization: CodTech IT Solutions
+- Duration: 4 Weeks
+- Intern id: CITS1201
+
+---
+
+1. Introduction
+
+Port scanning is a networking technique used to identify open and closed ports on a target system or website. Open ports may allow communication services such as web servers, email services, and file transfers.
+
+The Port Scanner project is developed using Python programming language and socket programming concepts. This project demonstrates how cybersecurity professionals analyze network services and identify accessible ports.
+
+The project is created for educational and cybersecurity learning purposes.
+
+---
+
+2. Objective
+
+The objectives of this project are:
+
+- To understand port scanning concepts
+- To learn socket programming in Python
+- To study network communication
+- To improve cybersecurity awareness
+- To understand open and closed ports
+
+---
+
+3. Technologies Used
+
+Technology| Purpose
+Python| Programming Language
+Socket Module| Network Communication
+VS Code / Pydroid 3| Code Editor
+GitHub| Project Hosting
+
+---
+
+4. Working Process
+
+The project works in the following steps:
+
+1. The user enters a target IP address or website.
+2. The program scans commonly used ports.
+3. Socket connections are created for each port.
+4. The program checks whether ports are open or closed.
+5. The scanning results are displayed on the screen.
+6. Results are stored in an output file.
+
+---
+
+5. Source Code
+
+import socket
+
+target = input("Enter Target IP or Website: ")
+
+ports = [20, 21, 22, 80, 443]
+
+for port in ports:
+
+    scanner = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
+
+    result = scanner.connect_ex((target, port))
+
+    if result == 0:
+        print(f"Port {port} is OPEN")
+
+    else:
+        print(f"Port {port} is CLOSED")
+
+    scanner.close()
+
+---
+
+6. Output
+
+Example Input:
+
+chrome.com
+
+Example Output:
+
+Port 80 is OPEN
+Port 443 is OPEN
+
+---
+
+7. Advantages
+
+- Helps understand networking concepts
+- Beginner-friendly cybersecurity project
+- Demonstrates socket programming
+- Useful for educational learning
+- Improves cybersecurity awareness
+
+---
+
+8. Limitations
+
+- Scans only selected ports
+- Does not perform advanced vulnerability analysis
+- Requires internet/network access
+- Educational use only
+
+---
+
+9. Conclusion
+
+The Port Scanner project successfully demonstrates how port scanning works using Python socket programming. It helps students understand networking and cybersecurity fundamentals in a simple and practical way.
+
+---
+
+10. Disclaimer
+
+This project is developed strictly for:
+
+- Educational Purposes
+- Cybersecurity Awareness
+- Ethical Learning
+
+Unauthorized scanning of systems without permission is not recommended.
+
+---
+
+THANK YOU
